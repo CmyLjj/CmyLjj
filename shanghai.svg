@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="282" viewBox="0 0 1200 282">
+<title>Miles — AI engineer in Shanghai</title>
+<defs>
+ <linearGradient id="sky" x2="1" y2=".2"><stop stop-color="#0b182e"/><stop offset=".48" stop-color="#173355"/><stop offset="1" stop-color="#6977a3"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe6b5"/><stop offset="1" stop-color="#ff8677"/></linearGradient>
+ <pattern id="lights" width="14" height="12" patternUnits="userSpaceOnUse"><path stroke="#ffdbad" stroke-width="2" d="M2 3h4"/><path stroke="#78bcbc" stroke-width="2" d="M9 9h3"/></pattern>
+</defs>
+<rect width="1200" height="282" rx="18" fill="url(#sky)"/>
+<circle cx="932" cy="150" r="103" fill="url(#sun)"/>
+<path stroke="#ffe8d2" opacity=".45" stroke-width="2" d="M631 124h120m-42-9h77m224-49h94m-62 9h105m-323 57h73"/>
+<path fill="#314564" d="M590 224v-26h52v-29h31v33h38v-50h37v30h22v-20h30v37h40v-44h52v39h37v-34h64v26h35v-51h49v44h49v-59h40v46h34v58Z"/>
+<g fill="#112641" stroke="#112641">
+<path d="M796 224l21-58V103h9v63l22 58h-7l-19-46-20 46Z"/><path stroke-width="3" d="M822 31v180"/><circle cx="822" cy="158" r="21"/><circle cx="822" cy="94" r="14"/><circle cx="822" cy="63" r="4"/>
+<path fill="#ef977d" stroke="none" d="M802 156h40v4h-40zm7-64h26v3h-26z"/>
+<path d="M886 220V123l6-1v-13h6V95h6V82h4V64h2v18h4v13h6v14h6v13h6v98Z"/>
+<path fill-rule="evenodd" d="M942 220l8-165h36l9 165Zm15-158h22l-5 20h-12Z"/>
+<path d="M1005 220Q1038 117 1018 32l35-10q16 60 12 198Z"/>
+<path stroke="#618b9c" fill="none" stroke-width="3" d="M1024 34q32 80-4 171m12-173q37 86 3 177M957 96l-5 105m-51-89v86m8-101v107m8-88v88"/>
+</g>
+<path fill="#0b192e" d="M475 225l154-12v-16h64v-30h35v42h13v-18h42v25h66v-41h27v32h62v-23h28v16h48v-29h31v38h32v-54h39v37h12v-25h37v36h35v-20h20v43H475Z"/>
+<path fill="url(#lights)" d="M696 171h29v41h-29zm50 23h34v16h-34zm105-15h21v26h-21zm229-21h33v49h-33zm51 14h30v31h-30z"/>
+<path stroke="#8ae0cc" opacity=".7" d="M517 226h683m-545 9h112m60 10h80m138-10h67m-159 26h77m55-8h88m-569-11h68"/>
+<path stroke="#ffc598" stroke-width="3" d="M792 234h46m-29 7h14m-18 11h32m141-16h50m-56 10h27m-99-10h20m-36 17h22"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="62" y="75" fill="#93e3d2" font-size="21" font-weight="bold" letter-spacing="4">SHANGHAI, CN</text>
+<text x="56" y="167" fill="white" font-size="98" font-weight="bold" letter-spacing="-4">Miles<tspan fill="#ffb292">.</tspan></text>
+<text x="62" y="220" fill="#e2eafa" font-size="29">AI engineer &amp; independent developer</text></g></svg>
